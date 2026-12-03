@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <extension type="plugin" group="system" method="upgrade">
-	<name>System - YOOtheme FLEXIContent Source</name>
+	<name>PLG_SYSTEM_YOOTHEMEFLEXICONTENT</name>
 	<author>Local integration</author>
 	<creationDate>2026-04-25</creationDate>
 	<copyright>(C) 2026</copyright>
 	<license>GNU General Public License version 2 or later</license>
-	<version>2.0.5</version>
-	<description>Adds FLEXIContent item and category dynamic content sources to YOOtheme Pro.</description>
+	<version>2.1.0</version>
+	<description>PLG_SYSTEM_YOOTHEMEFLEXICONTENT_XML_DESCRIPTION</description>
 	<scriptfile>script.php</scriptfile>
 	<files>
 		<filename plugin="yoothemeflexicontent">yoothemeflexicontent.php</filename>
@@ -15,5 +15,12 @@
 		<filename>CHANGELOG.md</filename>
 		<folder>packages</folder>
 		<folder>docs</folder>
+		<folder>language</folder>
 	</files>
+	<languages folder="language">
+		<language tag="en-GB">en-GB/plg_system_yoothemeflexicontent.ini</language>
+		<language tag="en-GB">en-GB/plg_system_yoothemeflexicontent.sys.ini</language>
+		<language tag="th-TH">th-TH/plg_system_yoothemeflexicontent.ini</language>
+		<language tag="th-TH">th-TH/plg_system_yoothemeflexicontent.sys.ini</language>
+	</languages>
 </extension>

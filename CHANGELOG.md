@@ -1,5 +1,15 @@
 # Changelog
 
+## 2.1.0 — 2026-12-03
+
+**[EN]**
+- Thai and English language files for the plugin name and description (the plugin has no settings screen, so there is no language switch; the YOOtheme panel text follows YOOtheme's own translations).
+- Fixed: installing on Joomla 6 failed with "Class Joomla\CMS\Filesystem\Folder not found". The installer now uses the Joomla framework filesystem classes and skips the YOOtheme cache folder when YOOtheme is not installed.
+
+**[TH]**
+- เพิ่มไฟล์ภาษาไทยและอังกฤษสำหรับชื่อและคำอธิบายปลั๊กอิน (ปลั๊กอินนี้ไม่มีหน้าตั้งค่า จึงไม่มีปุ่มสลับภาษา ส่วนข้อความในแผง YOOtheme ใช้คำแปลของ YOOtheme เอง)
+- แก้: ติดตั้งบน Joomla 6 ไม่ได้ ขึ้น "Class Joomla\CMS\Filesystem\Folder not found" ตอนนี้ตัวติดตั้งใช้คลาส filesystem ของ Joomla framework และข้ามโฟลเดอร์แคชของ YOOtheme เมื่อยังไม่ได้ติดตั้ง YOOtheme
+
 ## 2.0.5 - 2026-05-03
 
 - Fixed FLEXIContent field values that were selectable in YOOtheme but rendered empty.

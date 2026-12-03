@@ -2,8 +2,8 @@
 
 defined('_JEXEC') or die;
 
-use Joomla\CMS\Filesystem\File;
-use Joomla\CMS\Filesystem\Folder;
+use Joomla\Filesystem\File;
+use Joomla\Filesystem\Folder;
 use Joomla\CMS\Plugin\CMSPlugin;
 
 class PlgSystemYoothemeflexicontent extends CMSPlugin

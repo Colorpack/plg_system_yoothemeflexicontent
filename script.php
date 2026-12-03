@@ -3,8 +3,8 @@
 defined('_JEXEC') or die;
 
 use Joomla\CMS\Factory;
-use Joomla\CMS\Filesystem\File;
-use Joomla\CMS\Filesystem\Folder;
+use Joomla\Filesystem\File;
+use Joomla\Filesystem\Folder;
 
 class PlgSystemYoothemeflexicontentInstallerScript
 {
@@ -65,7 +65,8 @@ class PlgSystemYoothemeflexicontentInstallerScript
 
     protected function clearYoothemeSchemaCache(): void
     {
-        $files = Folder::files(JPATH_SITE . '/templates/yootheme/cache', '^schema-.*\.gql$', false, true);
+        $cache = JPATH_SITE . '/templates/yootheme/cache';
+        $files = is_dir($cache) ? Folder::files($cache, '^schema-.*\.gql$', false, true) : [];
 
         foreach ($files ?: [] as $file) {
             File::delete($file);
